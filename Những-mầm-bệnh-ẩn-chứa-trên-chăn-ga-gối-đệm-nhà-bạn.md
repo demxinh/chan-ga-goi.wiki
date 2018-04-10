@@ -33,4 +33,4 @@ Bên cạnh đó, ẩn náu trong chăn ga gối đệm nhà bạn còn rất nh
 
 Đầu tiên và vấn đề trong quá trình sử dụng bạn tránh để chăn ga gối bị ướt hoặc ở trong môi trường đó quá lâu. Nên giữ nhà cửa thông thoáng, sạch sẽ, theo định kỳ khoảng 3 tháng 1 lần bạn nên vệ sinh chăn ga gối đệm để loại bỏ toàn bộ các tác nhân gây hại như: Mạt bụi, nấm mốc, rệp,... Bạn có thể tự vệ sinh tại nhà hoặc sử dụng dịch vụ làm sạch từ các công ty vệ sinh chuyên nghiệp.
 
-Mong rằng những cảnh báo về những loại vi khuẩn trú ngụ trên chăn ga gối nhà bạn trên đây đã giúp chúng ta có nhận thức đúng đắn hơn về việc làm sạch [các bộ chăn ga gối đệm](changagoidem.org) nhà bạn. Hãy áp dụng những cách tốt nhất để làm sạch sản phẩm sẽ và mang lại giấc ngủ trọn vẹn nhất.
+Mong rằng những cảnh báo về những loại vi khuẩn trú ngụ trên chăn ga gối nhà bạn trên đây đã giúp chúng ta có nhận thức đúng đắn hơn về việc làm sạch [các bộ chăn ga gối đệm](https://changagoidem.org/) nhà bạn. Hãy áp dụng những cách tốt nhất để làm sạch sản phẩm sẽ và mang lại giấc ngủ trọn vẹn nhất.
